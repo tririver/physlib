@@ -777,6 +777,8 @@ public import PhyslibAlpha.QFT.InIn.Basic
 public import PhyslibAlpha.QFT.InIn.Contact
 public import PhyslibAlpha.QFT.InIn.Contour
 public import PhyslibAlpha.QFT.InIn.Graded
+public import PhyslibAlpha.QFT.InIn.Mixed
+public import PhyslibAlpha.QFT.InIn.Transfer
 public import PhyslibAlpha.QFT.Polarization
 public import PhyslibAlpha.QFT.Quadratic.Basic
 public import PhyslibAlpha.QFT.Quadratic.Canonical
