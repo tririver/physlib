@@ -272,6 +272,7 @@ public import PhyslibAlpha.CondensedMatter.TightBindingChain.VelocityBand.Basic
 public import PhyslibAlpha.CondensedMatter.TightBindingChain.VelocityBand.Width
 public import PhyslibAlpha.Cosmology.FLRW.LinearGrowth
 public import PhyslibAlpha.Cosmology.Inflation.BunchDavies
+public import PhyslibAlpha.Cosmology.Inflation.ConstantTurn.Basic
 public import PhyslibAlpha.Cosmology.Inflation.Contact.Basic
 public import PhyslibAlpha.Cosmology.Inflation.Contact.DeSitterTime
 public import PhyslibAlpha.Cosmology.Inflation.Contact.Squeezed.Basic
@@ -283,6 +284,8 @@ public import PhyslibAlpha.Cosmology.Inflation.Perturbations.Curvature
 public import PhyslibAlpha.Cosmology.Inflation.Perturbations.CurvaturePower
 public import PhyslibAlpha.Cosmology.Inflation.Perturbations.FLRW
 public import PhyslibAlpha.Cosmology.Inflation.Perturbations.ScalarSector
+public import PhyslibAlpha.Cosmology.Inflation.TwoField
+public import PhyslibAlpha.Cosmology.Inflation.TwoFieldAction
 public import PhyslibAlpha.Electromagnetism.BoxChargeConservation
 public import PhyslibAlpha.Electromagnetism.TemperedDistributional.WireJunction
 public import PhyslibAlpha.LatticeQFT.WilsonLoop
