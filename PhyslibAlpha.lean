@@ -274,6 +274,8 @@ public import PhyslibAlpha.Cosmology.FLRW.LinearGrowth
 public import PhyslibAlpha.Cosmology.Inflation.BunchDavies
 public import PhyslibAlpha.Cosmology.Inflation.Contact.Basic
 public import PhyslibAlpha.Cosmology.Inflation.Contact.DeSitterTime
+public import PhyslibAlpha.Cosmology.Inflation.Contact.Squeezed.Basic
+public import PhyslibAlpha.Cosmology.Inflation.Contact.Squeezed.TimeWindow
 public import PhyslibAlpha.Cosmology.Inflation.Massive
 public import PhyslibAlpha.Cosmology.Inflation.Massless
 public import PhyslibAlpha.Cosmology.Inflation.Perturbations.Constraints
