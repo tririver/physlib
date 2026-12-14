@@ -779,6 +779,7 @@ public import PhyslibAlpha.QFT.InIn.Contact
 public import PhyslibAlpha.QFT.InIn.ContactMoment
 public import PhyslibAlpha.QFT.InIn.Contour
 public import PhyslibAlpha.QFT.InIn.ContourVacuum
+public import PhyslibAlpha.QFT.InIn.Convergence
 public import PhyslibAlpha.QFT.InIn.Diagram
 public import PhyslibAlpha.QFT.InIn.Evaluation
 public import PhyslibAlpha.QFT.InIn.Exchange
