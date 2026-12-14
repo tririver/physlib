@@ -789,6 +789,7 @@ public import PhyslibAlpha.QFT.InIn.GraphProduct
 public import PhyslibAlpha.QFT.InIn.Kernel
 public import PhyslibAlpha.QFT.InIn.Mixed
 public import PhyslibAlpha.QFT.InIn.ModePair
+public import PhyslibAlpha.QFT.InIn.PowerVertex
 public import PhyslibAlpha.QFT.InIn.Response
 public import PhyslibAlpha.QFT.InIn.ScalarEvaluation
 public import PhyslibAlpha.QFT.InIn.Transfer
