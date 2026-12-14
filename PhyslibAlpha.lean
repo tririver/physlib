@@ -776,6 +776,7 @@ public import PhyslibAlpha.QFT.ConformalFieldTheory.TwistedFermion.SpectralZeta
 public import PhyslibAlpha.QFT.InIn.Basic
 public import PhyslibAlpha.QFT.InIn.Contact
 public import PhyslibAlpha.QFT.InIn.Contour
+public import PhyslibAlpha.QFT.InIn.ContourVacuum
 public import PhyslibAlpha.QFT.InIn.Evaluation
 public import PhyslibAlpha.QFT.InIn.Exchange
 public import PhyslibAlpha.QFT.InIn.FieldEvaluation
