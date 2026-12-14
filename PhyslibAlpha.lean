@@ -776,8 +776,11 @@ public import PhyslibAlpha.QFT.ConformalFieldTheory.TwistedFermion.SpectralZeta
 public import PhyslibAlpha.QFT.InIn.Basic
 public import PhyslibAlpha.QFT.InIn.Contact
 public import PhyslibAlpha.QFT.InIn.Contour
+public import PhyslibAlpha.QFT.InIn.Evaluation
 public import PhyslibAlpha.QFT.InIn.Exchange
+public import PhyslibAlpha.QFT.InIn.FieldEvaluation
 public import PhyslibAlpha.QFT.InIn.Graded
+public import PhyslibAlpha.QFT.InIn.Kernel
 public import PhyslibAlpha.QFT.InIn.Mixed
 public import PhyslibAlpha.QFT.InIn.Response
 public import PhyslibAlpha.QFT.InIn.Transfer
@@ -800,6 +803,7 @@ public import PhyslibAlpha.QFT.Wick.Partial
 public import PhyslibAlpha.QFT.Wick.PartialWickEquiv
 public import PhyslibAlpha.QFT.Wick.Relabel
 public import PhyslibAlpha.QFT.Wick.Star
+public import PhyslibAlpha.QFT.Wick.Statistics
 public import PhyslibAlpha.QFT.Wick.Symmetry
 public import PhyslibAlpha.QFT.Wick.Vacuum
 public import PhyslibAlpha.QFT.Wick.WickEquiv
